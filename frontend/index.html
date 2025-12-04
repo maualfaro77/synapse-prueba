@@ -19,9 +19,17 @@
         </header>
 
         <main class="main-content">
+            <!-- VISTA RÁPIDA PRIMERO -->
+            <section class="quick-view">
+                <h3>Vista rápida</h3>
+                <div class="quick-view-content">
+                    <p>Selecciona un horario para ver módulos</p>
+                </div>
+            </section>
+
             <!-- Sección de creación de horario -->
             <section class="create-section">
-                <h2>Horario Inteligente</h2>
+                <h2>Crear Nuevo Horario</h2>
                 
                 <form id="horarioForm" class="horario-form">
                     <div class="form-group">
@@ -42,14 +50,6 @@
                     <div id="listaHorarios" class="horarios-list">
                         <!-- Los horarios se cargarán aquí dinámicamente -->
                     </div>
-                </div>
-            </section>
-
-            <!-- Sección de vista rápida -->
-            <section class="quick-view">
-                <h3>Vista rápida</h3>
-                <div class="quick-view-content">
-                    <p>Selecciona un horario para ver módulos</p>
                 </div>
             </section>
 
@@ -104,6 +104,12 @@
         </main>
     </div>
 
+    <!-- Sistema de notificaciones -->
+    <div id="notifications"></div>
+    
+    <!-- Sistema de alertas (se crea dinámicamente) -->
+    
     <script src="script.js"></script>
+    <script src="indexScript.js"></script>
 </body>
 </html>
